@@ -13,7 +13,7 @@
   "devDependencies": {
     "autod": "^3.0.1",
     "benchmark": "^2.1.4",
-    "egg-bin": "^4.8.1",
+    "egg-bin": "^6.0.0",
     "egg-ci": "^1.8.0",
     "eslint": "^5.4.0",
     "eslint-config-egg": "^7.0.0",
