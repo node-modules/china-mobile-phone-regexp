@@ -16,7 +16,7 @@
     "egg-bin": "^4.8.1",
     "egg-ci": "^1.8.0",
     "eslint": "^5.4.0",
-    "eslint-config-egg": "^7.0.0",
+    "eslint-config-egg": "^14.0.0",
     "utility": "^1.14.0"
   },
   "engines": {
