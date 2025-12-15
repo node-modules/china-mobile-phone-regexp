@@ -17,7 +17,7 @@
     "egg-ci": "^1.8.0",
     "eslint": "^5.4.0",
     "eslint-config-egg": "^7.0.0",
-    "utility": "^1.14.0"
+    "utility": "^2.0.0"
   },
   "engines": {
     "node": ">=8.0.0"
