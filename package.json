@@ -15,7 +15,7 @@
     "benchmark": "^2.1.4",
     "egg-bin": "^4.8.1",
     "egg-ci": "^1.8.0",
-    "eslint": "^5.4.0",
+    "eslint": "^10.0.0",
     "eslint-config-egg": "^7.0.0",
     "utility": "^1.14.0"
   },
